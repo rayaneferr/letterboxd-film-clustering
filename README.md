@@ -9,21 +9,36 @@ des histoires plutôt que de simples étiquettes de genre.
 > son synopsis avec un réseau de neurones, puis on fait émerger des groupes de
 > films et on les interprète.
 
+## 📊 Résultats
+
+### 1. Une cartographie qui s'auto-organise
+
 ![Carte des clusters](assets/cluster_map.png)
 
-Sans aucune étiquette fournie, 290 films s'organisent en 5 groupes cohérents
+Sans aucune étiquette fournie, 290 films s'organisent en **5 groupes cohérents**
 (animation familiale, horreur, drame/crime, SF cérébrale, aventure/blockbuster),
 uniquement à partir de la sémantique des synopsis et des genres.
 
-## 📊 Voir les résultats
+### 2. Ce que ça révèle de mon goût
 
-Le notebook est **exécuté avec ses sorties** : graphiques et tableaux s'affichent
-directement sur GitHub, sans rien lancer.
+![Note moyenne par cluster](assets/taste_by_cluster.png)
 
-- **Lire le notebook** → [`notebooks/film_clustering.ipynb`](notebooks/film_clustering.ipynb)
-  (ou via [nbviewer](https://nbviewer.org/github/rayaneferr/letterboxd-film-clustering/blob/main/notebooks/film_clustering.ipynb) pour un rendu plus propre)
-- **Version interactive** (survol des points pour voir les titres) : exécuter le
-  notebook en local après avoir mis `pio.renderers.default = "notebook"`.
+En croisant les clusters avec mes notes, une tendance se dessine : je préfère
+l'aventure/SF et le drame/crime à l'animation familiale.
+*(Signal indicatif : ~21 films notés seulement.)*
+
+### 3. Ouverture — prédire mes notes
+
+![Films non notés recommandés](assets/top_predictions.png)
+
+Faute d'assez de films notés pour un vrai modèle de régression, une approche
+**par similarité** (k plus proches voisins dans l'espace des embeddings) suggère
+les films non notés que je devrais aimer — résultats cohérents avec mes clusters
+préférés.
+
+> 🔬 **Toute la démarche, le code et les détails** sont dans le notebook :
+> [`notebooks/film_clustering.ipynb`](notebooks/film_clustering.ipynb)
+> (ou via [nbviewer](https://nbviewer.org/github/rayaneferr/letterboxd-film-clustering/blob/main/notebooks/film_clustering.ipynb)).
 
 ## Pipeline
 
