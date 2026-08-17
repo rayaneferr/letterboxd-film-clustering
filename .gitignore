@@ -1,0 +1,20 @@
+# Secrets — ne JAMAIS commiter la clé API
+.env
+
+# Données perso (export Letterboxd) et cache TMDB
+data/raw/
+data/processed/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Modèles / caches lourds
+*.pkl
+.cache/
+
+# OS / éditeur
+.DS_Store
+.vscode/

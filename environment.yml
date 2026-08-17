@@ -1,0 +1,25 @@
+# Environnement conda reproductible (data science / notebook).
+#   conda env create -f environment.yml
+#   conda activate film-clustering
+name: film-clustering
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pandas
+  - numpy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - plotly
+  - requests
+  - python-dotenv
+  - jupyter
+  - ipykernel
+  - tqdm
+  # Installés via pip (plus à jour côté PyPI)
+  - pip
+  - pip:
+      - sentence-transformers   # embeddings de synopsis (deep learning NLP)
+      - umap-learn              # réduction de dimension
+      - hdbscan                 # clustering par densité
