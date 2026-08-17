@@ -15,6 +15,16 @@ Sans aucune étiquette fournie, 290 films s'organisent en 5 groupes cohérents
 (animation familiale, horreur, drame/crime, SF cérébrale, aventure/blockbuster),
 uniquement à partir de la sémantique des synopsis et des genres.
 
+## 📊 Voir les résultats
+
+Le notebook est **exécuté avec ses sorties** : graphiques et tableaux s'affichent
+directement sur GitHub, sans rien lancer.
+
+- **Lire le notebook** → [`notebooks/film_clustering.ipynb`](notebooks/film_clustering.ipynb)
+  (ou via [nbviewer](https://nbviewer.org/github/rayaneferr/letterboxd-film-clustering/blob/main/notebooks/film_clustering.ipynb) pour un rendu plus propre)
+- **Version interactive** (survol des points pour voir les titres) : exécuter le
+  notebook en local après avoir mis `pio.renderers.default = "notebook"`.
+
 ## Pipeline
 
 1. **Ingestion** — parsing de l'export Letterboxd (`src/letterboxd.py`)
